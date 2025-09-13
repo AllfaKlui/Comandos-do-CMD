@@ -79,7 +79,6 @@ Kaell Alex Marques da Silva
 
 ## 📧 Contato
 kaellalex0311@gmail.com
-perfil no GitHub
 
 ## 🧠 O que aprendi?
 
